@@ -1,0 +1,11 @@
+# NAME: Whatsapp
+# ACTUALIZED: 2026-07-14 (вручную, на основе Meta AS32934 и network requirements)
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 0
+DOMAIN,graph.facebook.com
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-KEYWORD,whatsapp
